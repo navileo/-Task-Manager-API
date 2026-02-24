@@ -1,0 +1,24 @@
+# Environment
+.env
+*.env
+
+# Virtual environment
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Local databases
+app.db
+
+# Alembic
+alembic/versions/
+
+# OS
+.DS_Store
+Thumbs.db
